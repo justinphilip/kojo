@@ -172,7 +172,6 @@ const ProfileScreen: React.FC = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    // backgroundColor:"green",
     borderTopRightRadius:30,
     borderTopLeftRadius:30,
   },

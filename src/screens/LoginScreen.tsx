@@ -164,12 +164,6 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
     color: '#111827',
   },
-  inputWrapper: {
-    // flexDirection: 'row',
-    // borderColor: 'rgba(232, 236, 244, 1)',
-    // borderWidth: 1,
-    // gap: 10,
-  },
   biometricContainer: {
     flexDirection: 'row',
     alignItems: 'center',

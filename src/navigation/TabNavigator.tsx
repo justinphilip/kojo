@@ -24,6 +24,8 @@ const TabNavigator: React.FC = () => {
           paddingBottom: 10,
           paddingTop: 10,
           height: 70,
+          backgroundColor: 'white',
+          borderRadius: 30,
         },
         tabBarLabelStyle: {
           fontSize: 12,
@@ -116,12 +118,7 @@ const TabNavigator: React.FC = () => {
         component={ProfileScreen}
         options={{
           tabBarLabel: '',
-          tabBarIcon: ({ focused }) => (
-            <Image 
-             
-              source={images.profileSmall} 
-            />
-          ),
+          tabBarIcon: ({ focused }) => <Image source={images.profileSmall} />,
         }}
       />
     </Tab.Navigator>

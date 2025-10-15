@@ -8,8 +8,8 @@ homeLine: require('./homelined.png'),
 biometric: require('./biometric.png'),
 building: require('./buildings.png'),
 search: require('./search.png'),
-profile: require('./Profile.png'),
 profileSmall: require('./Profilesmall.png'),
+profile: require('./Profile.png'),
 email: require('./email.png'),
 phone: require('./phone.png'),
 dob: require('./email.png'),
@@ -28,11 +28,10 @@ bell: require('./bell.png'),
 back:require('./back.png'),
 leftback:require('./leftback.png'),
 arrow:require('./arrowDown.png'),
-// arrow:require('./arrow.png'),
+loan:require('./loanRequest.png'),
+card:require('./card.png'),
+finance:require('./chart.png'),
+chatsupport:require('./messageicon.png'),
 usa:require('./US.png'),
-
-
-
-
+Add:require('./Add.png'),
 };
-

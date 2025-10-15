@@ -82,7 +82,6 @@ const ScreenWrapper: React.FC<ScreenWrapperProps> = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    // backgroundColor:"blue",
   },
   header: {
     flexDirection: 'row',
@@ -99,8 +98,7 @@ const styles = StyleSheet.create({
   },
   titleContainer: {
     flex: 1,
-    paddingLeft:31
-    // alignItems: 'center',
+    paddingLeft:31,
   },
   title: {
     fontSize: 18,
@@ -122,4 +120,3 @@ const styles = StyleSheet.create({
 });
 
 export default ScreenWrapper;
-

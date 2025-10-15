@@ -6,6 +6,7 @@ interface CircularProgressProps {
   size?: number;
   strokeWidth?: number;
   gap?: number;
+  minScore?: number;
   maxScore?: number;
   backgroundColor?: string;
 }
@@ -15,6 +16,7 @@ const CircularProgress: React.FC<CircularProgressProps> = ({
   size = 280,
   strokeWidth = 6,
   gap = 5,
+  minScore = 650,
   maxScore = 850,
   backgroundColor = '#E5E7EB',
 }) => {
@@ -33,9 +35,8 @@ const CircularProgress: React.FC<CircularProgressProps> = ({
   const remainingSegments = 3;
   const remainingAngle = 90;
   const otherSegmentAngle = remainingAngle / remainingSegments;
-
-  const progress = (score / maxScore) * 100;
-
+  const normalizedScore = Math.max(minScore, Math.min(maxScore, score));
+  const progress = ((normalizedScore - minScore) / (maxScore - minScore)) * 100;
   const progressRatio = progress / 100;
   const filledSegments = Math.floor(progressRatio * totalSegments);
   const partialFill = (progressRatio * totalSegments) % 1;
